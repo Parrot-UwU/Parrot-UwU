@@ -1,6 +1,6 @@
 # Hi, I'm Ansh 👋
 
-I run **[Ansh Infotech](https://anshinfotech.odoo.com)**, a laptop and PC repair shop in Ghaziabad, and I build software for real problems I run into. I design and test the products and build them with AI coding tools.
+I'm a student from Ghaziabad who loves electronics, coding projects and content creation. I build software for real problems I run into. I design and test the products and build them with AI coding tools.
 
 ## Projects
 
